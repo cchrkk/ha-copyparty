@@ -1,3 +1,7 @@
+## 1.0.11
+
+- copyparty 1.20.29 (upstream release, 2026-12-05).
+
 ## 1.0.10
 
 - copyparty 1.20.28 (upstream release, 2026-11-24).
